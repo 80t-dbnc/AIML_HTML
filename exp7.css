@@ -1,0 +1,52 @@
+body {
+    font-family: Georgia;
+}
+
+.container {
+    border: 2px solid black;
+    padding: 7px;
+    width: 95%;
+    margin: auto;
+}
+
+.header {
+    background-color: lightgray;
+    padding: 15px;
+    text-align: right;
+    display: block;
+}
+
+.header span {
+    color: red;
+    display: inline;
+}
+
+.menu {
+    margin-top: 12px;
+}
+
+.menu a {
+    display: inline-block;
+    background-color: lightblue;
+    padding: 8px;
+    margin-right: 5px;
+    color: purple;
+    text-decoration: none;
+}
+
+.menu2 {
+    margin-top: 8px;
+}
+
+.menu2 a {
+    display: inline-block;
+    background-color: lightgreen;
+    padding: 8px;
+    margin-right: 5px;
+    color: darkgreen;
+    text-decoration: none;
+}
+
+.clear {
+    clear: both;
+}
