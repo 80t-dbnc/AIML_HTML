@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>hotel room booking</title>
+</head>
+<body>
+    <centre>
+        <h1>hotel room boking form</h1>
+         
+        <form>
+            full name:<input type = "text" name = "name"required>
+            <br> <br>
+            email:
+            <input type="email" name="email"required>
+            <br><br>
+
+            phone:
+            <input type="tel" name = "enter your phone number"required>
+            <br><br>
+
+             check-in date:
+             <input type="date" name="checkin" required>
+             <br><br>
+
+              check-out date:
+              <input type="date" name="checkout"required>
+              <br><br>
+
+              Room type:
+              <select name="room">
+                <option>single room</option>
+                <option>doube room</option>
+                <option>deluxe</option>
+                <option>Suite</option>
+              </select>
+              <br><br>
+
+              Number of guest:
+              <input type="number" name="guest" min="1">
+              <br><br>
+
+              special request:
+              <br><br>
+
+              <textarea name="request" rows="5" cols="45"></textarea>
+              <br><br>
+            
+              <input type="submit" value="book now">
+              <input type="reset" value="reset form">
+        </form>
+    </centre>
+</body>
+</html>
